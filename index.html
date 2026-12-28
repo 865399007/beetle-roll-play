@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" /><meta name="robots" content="noindex,nofollow" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#aca469" />
+    <title>别惹屎壳郎 · 微缩田野 V2.4</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cellipse cx='20' cy='21' rx='15' ry='18' fill='%23493a30' stroke='%2329221e' stroke-width='4'/%3E%3Cpath d='M20 3V31' stroke='%2329221e' stroke-width='3'/%3E%3Cpath d='M5 26H35' stroke='%23ae3421' stroke-width='6'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="./assets/index-BfOC17h-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D1oSHELK.css">
+  </head>
+  <body data-state="ready">
+    <canvas id="game" aria-label="微缩田野"></canvas>
+    <div id="edges"></div>
+    <div id="hud">
+      <button id="pause" class="circle"></button>
+      <button id="skins" class="ready" aria-label="外观" title="甲壳衣橱">
+        <i class="coin"></i><span id="cash">0</span>
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+          <path d="M10 4Q16 12 22 4L30 9L26 17L23 15V28H9V15L6 17L2 9Z" />
+        </svg>
+      </button>
+      <div id="status">
+        <div id="timer">
+          <b>05:<span>00</span></b>
+        </div>
+        <div id="progress">
+          <span id="level">Lv.1</span>
+          <div id="weight">
+            <div></div>
+            <b>0 / 10 XP</b>
+          </div>
+          <span id="mass">5 kg</span>
+        </div>
+        <div id="region" hidden></div>
+        <div id="encounter" hidden><b></b><span></span><i></i></div>
+        <div id="king" hidden>
+          <span></span>
+          <div><i></i></div>
+        </div>
+      </div>
+      <button id="growth" aria-label="进化与吞噬指南" hidden>
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+          <path d="m7 13 9-8 9 8m-18 8 9-8 9 8M16 14v13" /></svg
+        ><span></span>
+      </button>
+      <div id="combo" hidden></div>
+      <div id="bootLabel" hidden></div>
+      <div id="route"></div>
+      <div id="signals"></div>
+      <div id="lights" hidden><b></b><span>左右躲草垛，收集金草团</span></div>
+      <div id="tip"></div>
+      <div id="stick" aria-label="摇杆"><span></span></div>
+      <button id="boost" aria-label="冲刺" title="冲刺 · 空格">
+        <svg
+          viewBox="0 0 56 42"
+          fill="none"
+          stroke="currentColor"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          stroke-width="6.5"
+        >
+          <path d="M8 6L23 21L8 36M31 6L46 21L31 36" /></svg
+        ><em></em>
+      </button>
+      <div id="belt" aria-label="球面武器与融合">
+        <button aria-label="武器槽一"></button>
+        <button aria-label="武器槽二"></button><button aria-label="武器槽三"></button
+        ><button aria-label="武器槽四"></button>
+      </div>
+      <div id="modes" class="ready">
+        <button id="start">
+          <svg viewBox="0 0 36 36" fill="currentColor" aria-hidden="true">
+            <path d="M5 18 19 6l14 12v13H22v-9h-6v9H5Z" />
+            <path d="M2 16 19 2l16 14-2 3L19 7 4 19ZM26 4h4v9h-4Z" />
+          </svg>
+          <span>田野推球<small id="farmNote"></small></span>
+        </button>
+        <button id="downhill">
+          <svg viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+            <path d="M6 3h3v30H6zm5 2h20v16H11z" />
+            <path
+              fill="#8f452b"
+              d="M11 5h5v5h-5zm10 0h5v5h-5zm-5 5h5v6h-5zm10 0h5v6h-5zm-15 6h5v5h-5zm10 0h5v5h-5z"
+            />
+          </svg>
+          <span>下坡挑战<small id="raceNote"></small></span>
+        </button>
+      </div>
+    </div>
+    <div id="shade" hidden><section id="panel" role="dialog" aria-modal="true"></section></div>
+    <div id="alert" role="status"></div>
+  </body>
+</html>
