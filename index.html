@@ -13,19 +13,16 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cellipse cx='20' cy='21' rx='15' ry='18' fill='%23493a30' stroke='%2329221e' stroke-width='4'/%3E%3Cpath d='M20 3V31' stroke='%2329221e' stroke-width='3'/%3E%3Cpath d='M5 26H35' stroke='%23ae3421' stroke-width='6'/%3E%3C/svg%3E"
     />
-    <script type="module" crossorigin src="./assets/index-DYIFs4GW.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bh-SDcZ0.css">
+    <script type="module" crossorigin src="./assets/index-FxaHxWw7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DXuLEhfq.css">
   </head>
   <body data-state="ready">
     <canvas id="game" aria-label="屎壳郎毁灭世界"></canvas>
     <div id="edges"></div>
     <div id="hud">
       <button id="pause" class="circle play"></button>
-      <button id="skins" class="ready" aria-label="选择屎壳郎" title="选择屎壳郎">
-        <i class="coin"></i><span id="cash">0</span>
-        <span id="rosterLabel">角色</span>
-      </button>
-      <h1 id="gameTitle" class="ready">屎壳郎<span>毁灭世界</span></h1>
+      <button id="wallet" class="ready" aria-label="金币与小铺"><i class="coin"></i><span id="cash">0</span></button>
+      <h1 id="gameTitle" class="ready"><i>屎</i><i>壳</i><i>郎</i><i>毁</i><i>灭</i><i>世</i><i>界</i></h1>
       <div id="status" class="play">
         <div id="timer">
           <b>05:<span>00</span></b>
@@ -81,23 +78,19 @@
         ><button aria-label="武器槽四"></button>
       </div>
       <button class="ready" id="currentBeetle" aria-label="切换出战角色"></button>
+      <button class="ready" id="skins" aria-label="甲虫小铺，解锁角色与装扮"><span>小铺</span></button>
       <div class="ready" id="launch">
+        <div id="stagePicker" role="group" aria-label="切换关卡">
+          <button id="prevStage" aria-label="上一关"><svg viewBox="0 0 46 56" aria-hidden="true"><path fill="#7b3917" stroke="#532b15" stroke-linejoin="round" stroke-width="5" d="M5 26 34 4l4 9-2 12 4 7-2 18L7 34z"/><path fill="#ffdf8d" d="M4 26 34 4l3 9-3 12 4 6-2 13L5 30z"/><path fill="#fff2bb" d="M4 26 34 4l2 6-26 18z"/><path fill="#ec9933" d="m6 29 30 9v6zm28-12-2 9-11 5z"/></svg></button>
+          <button id="stages" aria-label="选择关卡，查看全部关卡">
+            <span aria-live="polite"><b id="stageNumber">01</b><b id="stageName">田野推球</b></span>
+            <small id="farmNote"></small>
+          </button>
+          <button id="nextStage" aria-label="下一关"><svg viewBox="0 0 46 56" aria-hidden="true"><path fill="#7b3917" stroke="#532b15" stroke-linejoin="round" stroke-width="5" d="M5 26 34 4l4 9-2 12 4 7-2 18L7 34z"/><path fill="#ffdf8d" d="M4 26 34 4l3 9-3 12 4 6-2 13L5 30z"/><path fill="#fff2bb" d="M4 26 34 4l2 6-26 18z"/><path fill="#ec9933" d="m6 29 30 9v6zm28-12-2 9-11 5z"/></svg></button>
+        </div>
         <button id="start">
-          <svg viewBox="0 0 36 36" fill="currentColor" aria-hidden="true">
-            <path d="M5 18 19 6l14 12v13H22v-9h-6v9H5Z" />
-            <path d="M2 16 19 2l16 14-2 3L19 7 4 19ZM26 4h4v9h-4Z" />
-          </svg>
-          <span><b id="stageName">田野推球</b><small id="farmNote"></small></span></button
-        ><button id="stages" aria-label="选择关卡">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linejoin="round"
-          >
-            <path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16" /></svg
-          >关卡
+          <svg viewBox="0 0 30 34" aria-hidden="true"><path fill="#8e3c17" d="M3 5 29 19 4 34 2 32Z"/><path fill="#fff3cd" d="M2 3Q2 0 6 2L28 15q3 2 0 4L5 31q-3 1-3-2Z"/></svg>
+          开始游戏
         </button>
       </div>
     </div>
